@@ -1,0 +1,13 @@
+metric	chain	value	unit
+AlphaFold mean pLDDT	NA	81.07792828685258	score
+AlphaFold E312 pLDDT	NA	92.75	score
+E312 relative SASA	A	0.16966556780863656	fraction
+E312 minimum distance to Fe2	A	10.223546981811523	A
+E312-R358 minimum charged-atom distance	A	2.754460573196411	A
+AlphaFold-to-6TP5 all-common-CA RMSD	A	0.6251651048660278	A
+AlphaFold-to-6TP5 common CA count	A	370	residues
+E312 relative SASA	B	0.16031157547157726	fraction
+E312 minimum distance to Fe2	B	10.405479431152344	A
+E312-R358 minimum charged-atom distance	B	2.816894292831421	A
+AlphaFold-to-6TP5 all-common-CA RMSD	B	0.4771451950073242	A
+AlphaFold-to-6TP5 common CA count	B	356	residues

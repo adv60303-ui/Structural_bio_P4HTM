@@ -1,0 +1,2 @@
+hgvs_c	hgvs_p	protein_length_aa	reference_codon	alternate_codon	reference_amino_acid	alternate_amino_acid	clinvar_accession	clinvar_variation_id	clinvar_classification	alphamissense_score	alphamissense_class
+NM_177939.3:c.934G>A	NP_808808.1:p.Glu312Lys	502	GAG	AAG	E	K	VCV004532794.1	4532794	Likely pathogenic	0.9862	LPath

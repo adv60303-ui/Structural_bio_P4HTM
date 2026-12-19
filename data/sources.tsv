@@ -1,0 +1,15 @@
+source_id	database_or_publication	release_or_accession	local_file	url	role	access_date
+uniprot	UniProtKB	Q9NXG6	data/raw/sequence/Q9NXG6.fasta	https://rest.uniprot.org/uniprotkb/Q9NXG6.fasta	Canonical P4H-TM protein sequence	2026-12-12
+refseq	NCBI RefSeq	NM_177939.3 / NP_808808.1	data/raw/sequence/NM_177939.3.gb	https://www.ncbi.nlm.nih.gov/nuccore/NM_177939.3	Coding sequence and transcript annotation	2026-12-12
+ensembl	Ensembl	ENST00000383729.9 / ENSG00000178467	data/raw/sequence/ENST00000383729.json	https://rest.ensembl.org/lookup/id/ENST00000383729?expand=1	Exon structure and genomic mapping	2026-12-12
+clinvar	NCBI ClinVar	VCV004532794.1	data/raw/sequence/ClinVar_VCV004532794.1.xml	https://www.ncbi.nlm.nih.gov/clinvar/variation/4532794/	Clinical classification of E312K	2026-12-12
+alphamissense	AlphaMissense	2023 release	data/raw/sequence/AlphaMissense_Q9NXG6.csv	https://zenodo.org/records/8208688	E312K missense score	2026-12-12
+pdb	RCSB Protein Data Bank	6TP5	structures/experimental/6TP5.cif	https://www.rcsb.org/structure/6TP5	Experimental wild-type P4H-TM structure	2026-12-12
+alphafold	AlphaFold Protein Structure Database	AF-Q9NXG6-F1 model v6	structures/alphafold/AF-Q9NXG6-F1-model_v6.pdb	https://alphafold.ebi.ac.uk/entry/Q9NXG6	Predicted wild-type structure and pLDDT	2026-12-12
+gnomad	gnomAD	v4.1.2	data/raw/population/gnomAD_v4.1.2_P4HTM.csv	https://gnomad.broadinstitute.org/gene/ENSG00000178467?dataset=gnomad_r4	Population variation and E312K frequency	2026-12-13
+hpa_tissue	Human Protein Atlas	HPA 26.0; Ensembl 109	data/raw/expression/rna_tissue_hpa.tsv.zip	https://www.proteinatlas.org/about/download	Tissue-level RNA expression	2026-12-13
+hpa_brain	Human Protein Atlas	HPA 26.0; Ensembl 109	data/raw/expression/rna_brain_region_hpa.tsv.zip	https://www.proteinatlas.org/about/download	Brain-region RNA expression	2026-12-13
+hpa_cell	Human Protein Atlas	HPA 26.0; Ensembl 109	data/raw/expression/rna_single_nuclei_cell_type_group.tsv.zip	https://www.proteinatlas.org/about/download	Brain cell-type-group RNA expression	2026-12-13
+case_2022	Kraatari-Tiri et al.	PMID 35908151	data/processed/E312K_published_cases.tsv	https://doi.org/10.1111/cge.14203	Published E312K clinical case	2026-12-13
+case_2024	Alomari et al.	PMID 39612909	data/processed/E312K_published_cases.tsv	https://doi.org/10.1016/j.seizure.2024.11.009	Published E312K clinical case	2026-12-13
+

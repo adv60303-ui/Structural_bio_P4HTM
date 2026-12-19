@@ -1,0 +1,13 @@
+field	value
+hgvs_c	NM_177939.3:c.934G>A
+hgvs_p	NP_808808.1:p.Glu312Lys
+protein_length_aa	502
+reference_codon	GAG
+alternate_codon	AAG
+reference_amino_acid	E
+alternate_amino_acid	K
+clinvar_accession	VCV004532794.1
+clinvar_variation_id	4532794
+clinvar_classification	Likely pathogenic
+alphamissense_score	0.9862
+alphamissense_class	LPath

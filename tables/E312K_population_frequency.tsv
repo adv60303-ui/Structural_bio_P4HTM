@@ -1,0 +1,2 @@
+gnomAD_release	gnomAD_ID	transcript	coding_consequence	protein_consequence	allele_count	allele_number	allele_frequency	homozygote_count	joint_filter
+v4.1.2	3-49004907-G-A	ENST00000383729.9	c.934G>A	p.Glu312Lys	2	1613270	1.2397180881067646e-06	0	PASS

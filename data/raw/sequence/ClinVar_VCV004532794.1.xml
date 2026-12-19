@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><VariationArchive VariationID="4532794" VariationName="NM_177939.3(P4HTM):c.934G&gt;A (p.Glu312Lys)" VariationType="single nucleotide variant" Accession="VCV004532794" Version="1" RecordType="classified" NumberOfSubmissions="1" NumberOfSubmitters="1" DateLastUpdated="2025-12-07" DateCreated="2025-12-07" MostRecentSubmission="2025-12-07">
+  <RecordStatus>current</RecordStatus>
+  <Species>Homo sapiens</Species>
+  <ClassifiedRecord>
+    <SimpleAllele AlleleID="4644280" VariationID="4532794">
+      <GeneList>
+        <Gene Symbol="P4HTM" FullName="prolyl 4-hydroxylase, transmembrane" GeneID="54681" HGNC_ID="HGNC:28858" Source="submitted" RelationshipType="within single gene">
+          <Location>
+            <CytogeneticLocation>3p21.31</CytogeneticLocation>
+            <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="48989908" stop="49007153" display_start="48989908" display_stop="49007153" Strand="+"/>
+            <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="49027340" stop="49044581" display_start="49027340" display_stop="49044581" Strand="+"/>
+          </Location>
+          <OMIM>614584</OMIM>
+        </Gene>
+      </GeneList>
+      <Name>NM_177939.3(P4HTM):c.934G&gt;A (p.Glu312Lys)</Name>
+      <CanonicalSPDI>NC_000003.12:49004906:G:A</CanonicalSPDI>
+      <VariantType>single nucleotide variant</VariantType>
+      <Location>
+        <CytogeneticLocation>3p21.31</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" forDisplay="true" AssemblyStatus="current" Chr="3" Accession="NC_000003.12" start="49004907" stop="49004907" display_start="49004907" display_stop="49004907" variantLength="1" positionVCF="49004907" referenceAlleleVCF="G" alternateAlleleVCF="A"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="3" Accession="NC_000003.11" start="49042340" stop="49042340" display_start="49042340" display_stop="49042340" variantLength="1" positionVCF="49042340" referenceAlleleVCF="G" alternateAlleleVCF="A"/>
+      </Location>
+      <ProteinChange>E312K</ProteinChange>
+      <HGVSlist>
+        <HGVS Assembly="GRCh37" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000003.11" sequenceAccession="NC_000003" sequenceVersion="11" change="g.49042340G&gt;A" Assembly="GRCh37">
+            <Expression>NC_000003.11:g.49042340G&gt;A</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Assembly="GRCh38" Type="genomic, top-level">
+          <NucleotideExpression sequenceAccessionVersion="NC_000003.12" sequenceAccession="NC_000003" sequenceVersion="12" change="g.49004907G&gt;A" Assembly="GRCh38">
+            <Expression>NC_000003.12:g.49004907G&gt;A</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="genomic">
+          <NucleotideExpression sequenceAccessionVersion="NG_029915.1" sequenceAccession="NG_029915" sequenceVersion="1" change="g.2704G&gt;A">
+            <Expression>NG_029915.1:g.2704G&gt;A</Expression>
+          </NucleotideExpression>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_177938.2" sequenceAccession="NM_177938" sequenceVersion="2" change="c.934G&gt;A">
+            <Expression>NM_177938.2:c.934G&gt;A</Expression>
+          </NucleotideExpression>
+          <ProteinExpression sequenceAccessionVersion="NP_808807.2" sequenceAccession="NP_808807" sequenceVersion="2" change="p.Glu312Lys" singleLetterProteinChange="E312K">
+            <Expression>NP_808807.2:p.Glu312Lys</Expression>
+          </ProteinExpression>
+          <MolecularConsequence ID="SO:0001583" Type="missense variant" DB="SO"/>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_177939.3" sequenceAccession="NM_177939" sequenceVersion="3" change="c.934G&gt;A" MANESelect="true">
+            <Expression>NM_177939.3:c.934G&gt;A</Expression>
+          </NucleotideExpression>
+          <ProteinExpression sequenceAccessionVersion="NP_808808.1" sequenceAccession="NP_808808" sequenceVersion="1" change="p.Glu312Lys" singleLetterProteinChange="E312K">
+            <Expression>NP_808808.1:p.Glu312Lys</Expression>
+          </ProteinExpression>
+          <MolecularConsequence ID="SO:0001583" Type="missense variant" DB="SO"/>
+        </HGVS>
+        <HGVS Type="coding">
+          <NucleotideExpression sequenceAccessionVersion="NM_177939.3" sequenceAccession="NM_177939" sequenceVersion="3" change="c.[934G&gt;A]" MANESelect="true">
+            <Expression>NM_177939.3:c.[934G&gt;A]</Expression>
+          </NucleotideExpression>
+          <MolecularConsequence ID="SO:0001583" Type="missense variant" DB="SO"/>
+        </HGVS>
+      </HGVSlist>
+    </SimpleAllele>
+    <RCVList>
+      <RCVAccession Title="NM_177939.3(P4HTM):c.934G&gt;A (p.Glu312Lys) AND Hypotonia, hypoventilation, impaired intellectual development, dysautonomia, epilepsy, and eye abnormalities" Accession="RCV006260812" Version="1">
+        <ClassifiedConditionList TraitSetID="48047">
+          <ClassifiedCondition DB="MedGen" ID="C5193124">Hypotonia, hypoventilation, impaired intellectual development, dysautonomia, epilepsy, and eye abnormalities</ClassifiedCondition>
+        </ClassifiedConditionList>
+        <RCVClassifications>
+          <GermlineClassification>
+            <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+            <Description DateLastEvaluated="2025-11-14" SubmissionCount="1">Likely pathogenic</Description>
+          </GermlineClassification>
+        </RCVClassifications>
+      </RCVAccession>
+    </RCVList>
+    <Classifications>
+      <GermlineClassification DateLastEvaluated="2025-11-14" NumberOfSubmissions="1" NumberOfSubmitters="1" DateCreated="2025-12-07" MostRecentSubmission="2025-12-07">
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description>Likely pathogenic</Description>
+        <Explanation DataSource="ClinVar" Type="public">Likely pathogenic (1)</Explanation>
+        <ConditionList>
+          <TraitSet ID="48047" Type="Disease" ContributesToAggregateClassification="true">
+            <Trait ID="42211" Type="Disease">
+              <Name>
+                <ElementValue Type="Preferred">Hypotonia, hypoventilation, impaired intellectual development, dysautonomia, epilepsy, and eye abnormalities</ElementValue>
+                <XRef ID="MONDO:0032780" DB="MONDO"/>
+              </Name>
+              <Name>
+                <ElementValue Type="Alternate">HYPOTONIA, HYPERVENTILATION, IMPAIRED INTELLECTUAL DEVELOPMENT, DYSAUTONOMIA, EPILEPSY, AND EYE ABNORMALITIES</ElementValue>
+                <XRef Type="Allelic variant" ID="614584.0003" DB="OMIM"/>
+                <XRef Type="Allelic variant" ID="614584.0005" DB="OMIM"/>
+                <XRef Type="Allelic variant" ID="614584.0001" DB="OMIM"/>
+                <XRef Type="Allelic variant" ID="614584.0002" DB="OMIM"/>
+                <XRef Type="Allelic variant" ID="614584.0004" DB="OMIM"/>
+              </Name>
+              <Symbol>
+                <ElementValue Type="Alternate">HIDEA</ElementValue>
+                <XRef Type="MIM" ID="618493" DB="OMIM"/>
+              </Symbol>
+              <XRef ID="C5193124" DB="MedGen"/>
+              <XRef ID="MONDO:0032780" DB="MONDO"/>
+              <XRef Type="MIM" ID="618493" DB="OMIM"/>
+            </Trait>
+          </TraitSet>
+        </ConditionList>
+      </GermlineClassification>
+    </Classifications>
+    <ClinicalAssertionList>
+      <ClinicalAssertion ID="13574025" SubmissionDate="2025-11-15" ContributesToAggregateClassification="true" DateLastUpdated="2025-12-07" DateCreated="2025-12-07">
+        <ClinVarSubmissionID localKey="V6" localKeyIsSubmitted="1" submittedAssembly="GRCh38"/>
+        <ClinVarAccession Accession="SCV007109531" DateUpdated="2025-12-07" DateCreated="2025-12-07" Type="SCV" Version="1" SubmitterName="Medical Genetics, Karadeniz Technical University" OrgID="510290" OrganizationCategory="laboratory"/>
+        <RecordStatus>current</RecordStatus>
+        <Classification DateLastEvaluated="2025-11-14">
+          <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+          <GermlineClassification>Likely pathogenic</GermlineClassification>
+          <Comment Type="public">PMID: 39612909</Comment>
+        </Classification>
+        <Assertion>variation to disease</Assertion>
+        <AttributeSet>
+          <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+          <Citation>
+            <ID Source="PubMed">25741868</ID>
+          </Citation>
+        </AttributeSet>
+        <ObservedInList>
+          <ObservedIn>
+            <Sample>
+              <Origin>maternal</Origin>
+              <Species TaxonomyId="9606">human</Species>
+              <AffectedStatus>yes</AffectedStatus>
+            </Sample>
+            <Method>
+              <MethodType>clinical testing</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="Description">not provided</Attribute>
+            </ObservedData>
+            <TraitSet Type="Finding">
+              <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+                <XRef DB="HP" ID="HP:0001250"/>
+              </Trait>
+              <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+                <XRef DB="HP" ID="HP:0001263"/>
+              </Trait>
+              <Comment Type="public">Found in a 7 years old girl with developmental encephalopathy, hypotonia and developmental delay as compound heterozygous with NM_177939.3:c.436+1G&gt;T. In silico analysis predicts deleterious effect, and ACMG classification is likely pathogenic.</Comment>
+            </TraitSet>
+          </ObservedIn>
+          <ObservedIn>
+            <Sample>
+              <Origin>maternal</Origin>
+              <Species TaxonomyId="9606">human</Species>
+              <AffectedStatus>yes</AffectedStatus>
+              <NumberTested>1</NumberTested>
+            </Sample>
+            <Method>
+              <MethodType>clinical testing</MethodType>
+            </Method>
+            <ObservedData>
+              <Attribute Type="VariantAlleles" integerValue="1"/>
+            </ObservedData>
+            <ObservedData>
+              <Attribute Type="SampleLocalID">P4</Attribute>
+            </ObservedData>
+            <TraitSet Type="Finding">
+              <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+                <XRef DB="HP" ID="HP:0001250"/>
+              </Trait>
+              <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+                <XRef DB="HP" ID="HP:0001263"/>
+              </Trait>
+              <Comment Type="public">Found in a 7 years old girl with developmental encephalopathy, hypotonia and developmental delay as compound heterozygous with NM_177939.3:c.436+1G&gt;T. In silico analysis predicts deleterious effect, and ACMG classification is likely pathogenic.</Comment>
+            </TraitSet>
+          </ObservedIn>
+        </ObservedInList>
+        <SimpleAllele>
+          <GeneList>
+            <Gene Symbol="P4HTM"/>
+          </GeneList>
+          <VariantType>Variation</VariantType>
+          <AttributeSet>
+            <Attribute Type="HGVS">NM_177939.3:c.[934G&gt;A]</Attribute>
+          </AttributeSet>
+        </SimpleAllele>
+        <TraitSet Type="Disease">
+          <Trait Type="Disease">
+            <XRef DB="OMIM" ID="618493" Type="MIM"/>
+          </Trait>
+        </TraitSet>
+        <SubmissionNameList>
+          <SubmissionName>SUB15773268</SubmissionName>
+        </SubmissionNameList>
+      </ClinicalAssertion>
+    </ClinicalAssertionList>
+    <TraitMappingList>
+      <TraitMapping ClinicalAssertionID="13574025" TraitType="Finding" MappingType="XRef" MappingValue="HP:0001250" MappingRef="HP">
+        <MedGen CUI="C0036572" Name="Seizure"/>
+      </TraitMapping>
+      <TraitMapping ClinicalAssertionID="13574025" TraitType="Finding" MappingType="XRef" MappingValue="HP:0001263" MappingRef="HP">
+        <MedGen CUI="C0557874" Name="Global developmental delay"/>
+      </TraitMapping>
+      <TraitMapping ClinicalAssertionID="13574025" TraitType="Disease" MappingType="XRef" MappingValue="618493" MappingRef="OMIM">
+        <MedGen CUI="C5193124" Name="Hypotonia, hypoventilation, impaired intellectual development, dysautonomia, epilepsy, and eye abnormalities"/>
+      </TraitMapping>
+      <TraitMapping ClinicalAssertionID="13574025" TraitType="Finding" MappingType="XRef" MappingValue="HP:0001250" MappingRef="HP">
+        <MedGen CUI="C0036572" Name="Seizure"/>
+      </TraitMapping>
+      <TraitMapping ClinicalAssertionID="13574025" TraitType="Finding" MappingType="XRef" MappingValue="HP:0001263" MappingRef="HP">
+        <MedGen CUI="C0557874" Name="Global developmental delay"/>
+      </TraitMapping>
+    </TraitMappingList>
+  </ClassifiedRecord>
+</VariationArchive>
+</ClinVarResult-Set>

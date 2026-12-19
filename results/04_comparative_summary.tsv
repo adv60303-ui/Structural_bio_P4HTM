@@ -1,0 +1,7 @@
+chain	background	n	E312_distance_to_Fe2_A	E312_midrank_percentile	self_position_excluded
+A	All other resolved residues	369	10.223546981811523	10.56910569105691	True
+A	rSASA-matched catalytic-domain residues	74	10.223546981811523	5.405405405405405	True
+A	gnomAD missense positions	244	10.223546981811523	9.836065573770492	True
+B	All other resolved residues	355	10.405479431152344	10.985915492957746	True
+B	rSASA-matched catalytic-domain residues	68	10.405479431152344	8.823529411764707	True
+B	gnomAD missense positions	234	10.405479431152344	10.256410256410257	True

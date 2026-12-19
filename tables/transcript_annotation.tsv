@@ -1,0 +1,2 @@
+transcript	assembly	genomic_position_grch38	exon_count	variant_exon	position_within_exon	mutant_protein_length_aa	premature_termination_codon_under_normal_splicing	nmd_predicted_under_normal_splicing
+ENST00000383729.9	GRCh38	49004907	9	6	47	502	False	False

@@ -1,0 +1,10 @@
+field	value
+transcript	ENST00000383729.9
+assembly	GRCh38
+genomic_position_grch38	49004907
+exon_count	9
+variant_exon	6
+position_within_exon	47
+mutant_protein_length_aa	502
+premature_termination_codon_under_normal_splicing	False
+nmd_predicted_under_normal_splicing	False

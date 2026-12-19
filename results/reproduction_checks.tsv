@@ -1,0 +1,33 @@
+check	observed	expected_from_article	tolerance	status
+protein length	502	502	exact	PASS
+reference codon	GAG	GAG	exact	PASS
+alternate codon	AAG	AAG	exact	PASS
+AlphaMissense score	0.9862	0.9862	1e-8	PASS
+exon count	9	9	exact	PASS
+variant exon	6	6	exact	PASS
+position within exon	47	47	exact	PASS
+AlphaFold mean pLDDT chain NA	81.07792828685258	81.08	0.01	PASS
+AlphaFold E312 pLDDT chain NA	92.75	92.75	0.01	PASS
+E312 relative SASA chain A	0.16966556780863656	0.17	0.005	PASS
+E312 relative SASA chain B	0.16031157547157726	0.16	0.005	PASS
+E312 minimum distance to Fe2 chain A	10.223546981811523	10.22	0.01	PASS
+E312 minimum distance to Fe2 chain B	10.405479431152344	10.41	0.01	PASS
+E312-R358 minimum charged-atom distance chain A	2.754460573196411	2.75	0.01	PASS
+E312-R358 minimum charged-atom distance chain B	2.816894292831421	2.82	0.01	PASS
+AlphaFold-to-6TP5 all-common-CA RMSD chain A	0.6251651048660278	0.625	0.002	PASS
+AlphaFold-to-6TP5 all-common-CA RMSD chain B	0.4771451950073242	0.477	0.002	PASS
+all-resolved background n chain A	369	369	exact	PASS
+E312 Fe2 percentile chain A	10.56910569105691	10.57	0.01	PASS
+all-resolved background n chain B	355	355	exact	PASS
+E312 Fe2 percentile chain B	10.985915492957746	10.99	0.01	PASS
+rSASA-matched background n chain A	74	74	exact	PASS
+gnomAD-position background n chain A	244	244	exact	PASS
+gnomAD allele count	2	2	exact	PASS
+gnomAD allele frequency	1.2397180881067646e-06	1.24e-06	1e-08	PASS
+published case count	2	2	exact	PASS
+HPA tissue count	40	40	exact	PASS
+highest-expression tissue	choroid plexus	choroid plexus	exact	PASS
+cerebral cortex rank	5	5	exact	PASS
+hypothalamus nTPM	77.4	77.4	0.01	PASS
+medulla oblongata nTPM	66.5	66.5	0.01	PASS
+pons nTPM	66.1	66.1	0.01	PASS

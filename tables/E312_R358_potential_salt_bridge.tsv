@@ -1,0 +1,9 @@
+chain	residue_pair	atom_pair	distance_A	criterion
+A	Glu312-Arg358	OE1-NE	3.6066040992736816	charged-atom distance <= 4.0 A
+A	Glu312-Arg358	OE1-NH2	2.9188153743743896	charged-atom distance <= 4.0 A
+A	Glu312-Arg358	OE2-NE	2.754460573196411	charged-atom distance <= 4.0 A
+A	Glu312-Arg358	OE2-NH2	3.4437665939331055	charged-atom distance <= 4.0 A
+B	Glu312-Arg358	OE1-NE	3.8210601806640625	charged-atom distance <= 4.0 A
+B	Glu312-Arg358	OE1-NH2	3.2350499629974365	charged-atom distance <= 4.0 A
+B	Glu312-Arg358	OE2-NE	2.816894292831421	charged-atom distance <= 4.0 A
+B	Glu312-Arg358	OE2-NH2	3.428126573562622	charged-atom distance <= 4.0 A

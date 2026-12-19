@@ -1,0 +1,9 @@
+metric	value	unit
+HPA tissues	40	tissues
+highest-expression tissue	choroid plexus	name
+cerebral cortex rank	5	rank
+hypothalamus expression	77.4	nTPM
+medulla oblongata expression	66.5	nTPM
+pons expression	66.1	nTPM
+excitatory neuron-group expression	117.5	nCPM
+inhibitory neuron-group expression	102.5	nCPM
